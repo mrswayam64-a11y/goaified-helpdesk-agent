@@ -1,0 +1,9 @@
+streamlit>=1.35
+python-dotenv>=1.0
+psycopg[binary]>=3.1
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+pypdf>=4.2
+requests>=2.31
+SpeechRecognition>=3.10
+pyttsx3>=2.90
